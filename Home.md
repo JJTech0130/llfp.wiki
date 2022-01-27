@@ -2,6 +2,9 @@
 
 ### This library is meant to control Lutron products with the LEAP protocol, for example **HomeWorks QS.**
 
+# This Wiki is outdated, just read llfp/__init.py__ for now! You can discover devices too!
+# There are also some tests scattered in the repo with more stuff.
+
 ### Installing
 First, get the .whl file from [here](https://github.com/JJTech0130/llfp/releases)
 
